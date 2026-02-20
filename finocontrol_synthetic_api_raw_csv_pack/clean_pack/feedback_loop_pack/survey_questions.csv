@@ -1,0 +1,741 @@
+question_id,survey_id,question_type,question_text
+SQ0000001,SV000343,free_text,How likely are you to recommend us?
+SQ0000002,SV000590,rating_0_10,How likely are you to recommend us?
+SQ0000003,SV000247,free_text,The platform was easy to use.
+SQ0000004,SV000234,free_text,What can we improve?
+SQ0000005,SV000092,likert_1_5,How likely are you to recommend us?
+SQ0000006,SV000391,likert_1_5,How satisfied are you with the course?
+SQ0000007,SV000507,free_text,What can we improve?
+SQ0000008,SV000276,free_text,How satisfied are you with the course?
+SQ0000009,SV000026,rating_0_10,Support resolved my issue quickly.
+SQ0000010,SV000371,likert_1_5,The platform was easy to use.
+SQ0000011,SV000445,free_text,Support resolved my issue quickly.
+SQ0000012,SV000133,likert_1_5,What can we improve?
+SQ0000013,SV000118,free_text,The platform was easy to use.
+SQ0000014,SV000127,rating_0_10,Support resolved my issue quickly.
+SQ0000015,SV000681,rating_0_10,The platform was easy to use.
+SQ0000016,SV000585,rating_0_10,Support resolved my issue quickly.
+SQ0000017,SV000177,likert_1_5,What can we improve?
+SQ0000018,SV000287,rating_0_10,How satisfied are you with the course?
+SQ0000019,SV000384,rating_0_10,How likely are you to recommend us?
+SQ0000020,SV000584,rating_0_10,How likely are you to recommend us?
+SQ0000021,SV000615,rating_0_10,What can we improve?
+SQ0000022,SV000239,likert_1_5,Support resolved my issue quickly.
+SQ0000023,SV000476,rating_0_10,How satisfied are you with the course?
+SQ0000024,SV000379,rating_0_10,How likely are you to recommend us?
+SQ0000025,SV000407,rating_0_10,What can we improve?
+SQ0000026,SV000065,likert_1_5,What can we improve?
+SQ0000027,SV000210,free_text,How likely are you to recommend us?
+SQ0000028,SV000463,rating_0_10,How satisfied are you with the course?
+SQ0000029,SV000422,likert_1_5,How likely are you to recommend us?
+SQ0000030,SV000144,rating_0_10,What can we improve?
+SQ0000031,SV000661,free_text,Support resolved my issue quickly.
+SQ0000032,SV000489,likert_1_5,What can we improve?
+SQ0000033,SV000691,rating_0_10,The platform was easy to use.
+SQ0000034,SV000246,rating_0_10,What can we improve?
+SQ0000035,SV000227,likert_1_5,Support resolved my issue quickly.
+SQ0000036,SV000323,free_text,What can we improve?
+SQ0000037,SV000198,likert_1_5,Support resolved my issue quickly.
+SQ0000038,SV000584,likert_1_5,How likely are you to recommend us?
+SQ0000039,SV000171,likert_1_5,What can we improve?
+SQ0000040,SV000670,rating_0_10,How satisfied are you with the course?
+SQ0000041,SV000502,rating_0_10,Support resolved my issue quickly.
+SQ0000042,SV000080,likert_1_5,How likely are you to recommend us?
+SQ0000043,SV000220,rating_0_10,What can we improve?
+SQ0000044,SV000047,likert_1_5,How satisfied are you with the course?
+SQ0000045,SV000210,rating_0_10,The platform was easy to use.
+SQ0000046,SV000104,rating_0_10,The platform was easy to use.
+SQ0000047,SV000187,likert_1_5,Support resolved my issue quickly.
+SQ0000048,SV000659,rating_0_10,Support resolved my issue quickly.
+SQ0000049,SV000442,rating_0_10,How likely are you to recommend us?
+SQ0000050,SV000358,likert_1_5,Support resolved my issue quickly.
+SQ0000051,SV000132,free_text,How likely are you to recommend us?
+SQ0000052,SV000091,free_text,How likely are you to recommend us?
+SQ0000053,SV000522,likert_1_5,How likely are you to recommend us?
+SQ0000054,SV000089,likert_1_5,How satisfied are you with the course?
+SQ0000055,SV000318,rating_0_10,What can we improve?
+SQ0000056,SV000668,rating_0_10,Support resolved my issue quickly.
+SQ0000057,SV000450,likert_1_5,How likely are you to recommend us?
+SQ0000058,SV000577,likert_1_5,How likely are you to recommend us?
+SQ0000059,SV000067,free_text,What can we improve?
+SQ0000060,SV000036,rating_0_10,Support resolved my issue quickly.
+SQ0000061,SV000470,rating_0_10,How likely are you to recommend us?
+SQ0000062,SV000552,rating_0_10,The platform was easy to use.
+SQ0000063,SV000451,rating_0_10,The platform was easy to use.
+SQ0000064,SV000081,rating_0_10,The platform was easy to use.
+SQ0000065,SV000157,likert_1_5,How likely are you to recommend us?
+SQ0000066,SV000483,likert_1_5,How satisfied are you with the course?
+SQ0000067,SV000307,rating_0_10,How satisfied are you with the course?
+SQ0000068,SV000296,likert_1_5,How likely are you to recommend us?
+SQ0000069,SV000550,likert_1_5,How satisfied are you with the course?
+SQ0000070,SV000310,rating_0_10,What can we improve?
+SQ0000071,SV000335,likert_1_5,How likely are you to recommend us?
+SQ0000072,SV000438,likert_1_5,The platform was easy to use.
+SQ0000073,SV000231,rating_0_10,The platform was easy to use.
+SQ0000074,SV000355,rating_0_10,What can we improve?
+SQ0000075,SV000331,rating_0_10,Support resolved my issue quickly.
+SQ0000076,SV000499,rating_0_10,Support resolved my issue quickly.
+SQ0000077,SV000046,likert_1_5,What can we improve?
+SQ0000078,SV000118,free_text,Support resolved my issue quickly.
+SQ0000079,SV000001,rating_0_10,What can we improve?
+SQ0000080,SV000629,rating_0_10,How likely are you to recommend us?
+SQ0000081,SV000111,rating_0_10,The platform was easy to use.
+SQ0000082,SV000694,rating_0_10,The platform was easy to use.
+SQ0000083,SV000038,likert_1_5,Support resolved my issue quickly.
+SQ0000084,SV000211,likert_1_5,Support resolved my issue quickly.
+SQ0000085,SV000065,likert_1_5,Support resolved my issue quickly.
+SQ0000086,SV000153,likert_1_5,What can we improve?
+SQ0000087,SV000312,rating_0_10,How likely are you to recommend us?
+SQ0000088,SV000032,rating_0_10,What can we improve?
+SQ0000089,SV000200,likert_1_5,Support resolved my issue quickly.
+SQ0000090,SV000687,likert_1_5,The platform was easy to use.
+SQ0000091,SV000614,free_text,Support resolved my issue quickly.
+SQ0000092,SV000103,rating_0_10,How satisfied are you with the course?
+SQ0000093,SV000496,likert_1_5,The platform was easy to use.
+SQ0000094,SV000177,rating_0_10,The platform was easy to use.
+SQ0000095,SV000682,likert_1_5,What can we improve?
+SQ0000096,SV000583,likert_1_5,The platform was easy to use.
+SQ0000097,SV000163,likert_1_5,The platform was easy to use.
+SQ0000098,SV000021,free_text,The platform was easy to use.
+SQ0000099,SV000091,rating_0_10,How satisfied are you with the course?
+SQ0000100,SV000061,rating_0_10,How satisfied are you with the course?
+SQ0000101,SV000665,rating_0_10,The platform was easy to use.
+SQ0000102,SV000348,likert_1_5,Support resolved my issue quickly.
+SQ0000103,SV000344,rating_0_10,How satisfied are you with the course?
+SQ0000104,SV000604,rating_0_10,Support resolved my issue quickly.
+SQ0000105,SV000026,likert_1_5,How satisfied are you with the course?
+SQ0000106,SV000425,rating_0_10,The platform was easy to use.
+SQ0000107,SV000170,free_text,What can we improve?
+SQ0000108,SV000075,free_text,What can we improve?
+SQ0000109,SV000084,likert_1_5,How satisfied are you with the course?
+SQ0000110,SV000428,free_text,How likely are you to recommend us?
+SQ0000111,SV000322,free_text,Support resolved my issue quickly.
+SQ0000112,SV000466,rating_0_10,Support resolved my issue quickly.
+SQ0000113,SV000121,rating_0_10,How likely are you to recommend us?
+SQ0000114,SV000541,rating_0_10,How likely are you to recommend us?
+SQ0000115,SV000382,likert_1_5,What can we improve?
+SQ0000116,SV000096,rating_0_10,What can we improve?
+SQ0000117,SV000530,free_text,What can we improve?
+SQ0000118,SV000665,rating_0_10,How likely are you to recommend us?
+SQ0000119,SV000109,likert_1_5,How likely are you to recommend us?
+SQ0000120,SV000084,likert_1_5,Support resolved my issue quickly.
+SQ0000121,SV000408,rating_0_10,Support resolved my issue quickly.
+SQ0000122,SV000520,rating_0_10,The platform was easy to use.
+SQ0000123,SV000263,rating_0_10,How satisfied are you with the course?
+SQ0000124,SV000348,free_text,How likely are you to recommend us?
+SQ0000125,SV000370,likert_1_5,Support resolved my issue quickly.
+SQ0000126,SV000068,rating_0_10,What can we improve?
+SQ0000127,SV000426,free_text,The platform was easy to use.
+SQ0000128,SV000309,rating_0_10,How likely are you to recommend us?
+SQ0000129,SV000512,rating_0_10,The platform was easy to use.
+SQ0000130,SV000340,rating_0_10,The platform was easy to use.
+SQ0000131,SV000299,likert_1_5,What can we improve?
+SQ0000132,SV000079,rating_0_10,What can we improve?
+SQ0000133,SV000269,rating_0_10,The platform was easy to use.
+SQ0000134,SV000137,rating_0_10,How satisfied are you with the course?
+SQ0000135,SV000166,rating_0_10,What can we improve?
+SQ0000136,SV000627,free_text,How satisfied are you with the course?
+SQ0000137,SV000071,rating_0_10,Support resolved my issue quickly.
+SQ0000138,SV000177,rating_0_10,Support resolved my issue quickly.
+SQ0000139,SV000353,rating_0_10,How likely are you to recommend us?
+SQ0000140,SV000200,free_text,Support resolved my issue quickly.
+SQ0000141,SV000488,rating_0_10,How satisfied are you with the course?
+SQ0000142,SV000693,rating_0_10,What can we improve?
+SQ0000143,SV000260,likert_1_5,What can we improve?
+SQ0000144,SV000694,likert_1_5,How satisfied are you with the course?
+SQ0000145,SV000605,rating_0_10,How satisfied are you with the course?
+SQ0000146,SV000463,likert_1_5,Support resolved my issue quickly.
+SQ0000147,SV000239,free_text,How satisfied are you with the course?
+SQ0000148,SV000306,likert_1_5,Support resolved my issue quickly.
+SQ0000149,SV000535,likert_1_5,What can we improve?
+SQ0000150,SV000482,likert_1_5,Support resolved my issue quickly.
+SQ0000151,SV000418,rating_0_10,How satisfied are you with the course?
+SQ0000152,SV000681,likert_1_5,How likely are you to recommend us?
+SQ0000153,SV000286,rating_0_10,How satisfied are you with the course?
+SQ0000154,SV000236,likert_1_5,How likely are you to recommend us?
+SQ0000155,SV000267,likert_1_5,How likely are you to recommend us?
+SQ0000156,SV000274,rating_0_10,Support resolved my issue quickly.
+SQ0000157,SV000123,free_text,How likely are you to recommend us?
+SQ0000158,SV000408,likert_1_5,The platform was easy to use.
+SQ0000159,SV000288,rating_0_10,How satisfied are you with the course?
+SQ0000160,SV000550,rating_0_10,Support resolved my issue quickly.
+SQ0000161,SV000325,free_text,Support resolved my issue quickly.
+SQ0000162,SV000220,likert_1_5,What can we improve?
+SQ0000163,SV000424,rating_0_10,How likely are you to recommend us?
+SQ0000164,SV000095,likert_1_5,How satisfied are you with the course?
+SQ0000165,SV000611,rating_0_10,Support resolved my issue quickly.
+SQ0000166,SV000201,likert_1_5,How likely are you to recommend us?
+SQ0000167,SV000568,likert_1_5,Support resolved my issue quickly.
+SQ0000168,SV000374,likert_1_5,What can we improve?
+SQ0000169,SV000491,likert_1_5,Support resolved my issue quickly.
+SQ0000170,SV000470,likert_1_5,Support resolved my issue quickly.
+SQ0000171,SV000548,rating_0_10,How likely are you to recommend us?
+SQ0000172,SV000124,free_text,How likely are you to recommend us?
+SQ0000173,SV000134,likert_1_5,The platform was easy to use.
+SQ0000174,SV000616,rating_0_10,What can we improve?
+SQ0000175,SV000301,likert_1_5,What can we improve?
+SQ0000176,SV000167,likert_1_5,What can we improve?
+SQ0000177,SV000348,rating_0_10,What can we improve?
+SQ0000178,SV000517,likert_1_5,How likely are you to recommend us?
+SQ0000179,SV000630,rating_0_10,Support resolved my issue quickly.
+SQ0000180,SV000272,likert_1_5,What can we improve?
+SQ0000181,SV000551,rating_0_10,How likely are you to recommend us?
+SQ0000182,SV000131,rating_0_10,The platform was easy to use.
+SQ0000183,SV000461,rating_0_10,What can we improve?
+SQ0000184,SV000472,likert_1_5,How likely are you to recommend us?
+SQ0000185,SV000172,likert_1_5,How satisfied are you with the course?
+SQ0000186,SV000690,rating_0_10,How satisfied are you with the course?
+SQ0000187,SV000186,rating_0_10,The platform was easy to use.
+SQ0000188,SV000690,rating_0_10,Support resolved my issue quickly.
+SQ0000189,SV000121,rating_0_10,How satisfied are you with the course?
+SQ0000190,SV000357,rating_0_10,How satisfied are you with the course?
+SQ0000191,SV000087,free_text,How satisfied are you with the course?
+SQ0000192,SV000289,rating_0_10,What can we improve?
+SQ0000193,SV000298,likert_1_5,What can we improve?
+SQ0000194,SV000686,rating_0_10,How satisfied are you with the course?
+SQ0000195,SV000325,likert_1_5,What can we improve?
+SQ0000196,SV000405,free_text,What can we improve?
+SQ0000197,SV000170,likert_1_5,The platform was easy to use.
+SQ0000198,SV000468,likert_1_5,How likely are you to recommend us?
+SQ0000199,SV000518,likert_1_5,The platform was easy to use.
+SQ0000200,SV000122,rating_0_10,The platform was easy to use.
+SQ0000201,SV000536,likert_1_5,How likely are you to recommend us?
+SQ0000202,SV000491,rating_0_10,The platform was easy to use.
+SQ0000203,SV000337,likert_1_5,What can we improve?
+SQ0000204,SV000300,likert_1_5,How satisfied are you with the course?
+SQ0000205,SV000066,likert_1_5,How satisfied are you with the course?
+SQ0000206,SV000582,likert_1_5,The platform was easy to use.
+SQ0000207,SV000064,likert_1_5,The platform was easy to use.
+SQ0000208,SV000437,rating_0_10,Support resolved my issue quickly.
+SQ0000209,SV000076,likert_1_5,Support resolved my issue quickly.
+SQ0000210,SV000561,rating_0_10,What can we improve?
+SQ0000211,SV000514,likert_1_5,The platform was easy to use.
+SQ0000212,SV000198,likert_1_5,Support resolved my issue quickly.
+SQ0000213,SV000372,rating_0_10,What can we improve?
+SQ0000214,SV000232,likert_1_5,How likely are you to recommend us?
+SQ0000215,SV000397,likert_1_5,What can we improve?
+SQ0000216,SV000493,likert_1_5,Support resolved my issue quickly.
+SQ0000217,SV000474,free_text,What can we improve?
+SQ0000218,SV000320,likert_1_5,Support resolved my issue quickly.
+SQ0000219,SV000427,rating_0_10,The platform was easy to use.
+SQ0000220,SV000522,rating_0_10,The platform was easy to use.
+SQ0000221,SV000452,rating_0_10,The platform was easy to use.
+SQ0000222,SV000489,rating_0_10,What can we improve?
+SQ0000223,SV000572,free_text,What can we improve?
+SQ0000224,SV000052,rating_0_10,The platform was easy to use.
+SQ0000225,SV000648,rating_0_10,Support resolved my issue quickly.
+SQ0000226,SV000129,free_text,What can we improve?
+SQ0000227,SV000488,free_text,What can we improve?
+SQ0000228,SV000407,rating_0_10,The platform was easy to use.
+SQ0000229,SV000466,rating_0_10,How likely are you to recommend us?
+SQ0000230,SV000132,rating_0_10,The platform was easy to use.
+SQ0000231,SV000283,rating_0_10,How likely are you to recommend us?
+SQ0000232,SV000383,rating_0_10,Support resolved my issue quickly.
+SQ0000233,SV000286,likert_1_5,The platform was easy to use.
+SQ0000234,SV000131,rating_0_10,What can we improve?
+SQ0000235,SV000371,free_text,How likely are you to recommend us?
+SQ0000236,SV000159,likert_1_5,How likely are you to recommend us?
+SQ0000237,SV000357,likert_1_5,The platform was easy to use.
+SQ0000238,SV000011,rating_0_10,How satisfied are you with the course?
+SQ0000239,SV000625,rating_0_10,Support resolved my issue quickly.
+SQ0000240,SV000293,free_text,What can we improve?
+SQ0000241,SV000326,rating_0_10,How satisfied are you with the course?
+SQ0000242,SV000285,free_text,What can we improve?
+SQ0000243,SV000407,rating_0_10,How satisfied are you with the course?
+SQ0000244,SV000083,likert_1_5,What can we improve?
+SQ0000245,SV000175,rating_0_10,Support resolved my issue quickly.
+SQ0000246,SV000449,likert_1_5,Support resolved my issue quickly.
+SQ0000247,SV000021,rating_0_10,What can we improve?
+SQ0000248,SV000111,rating_0_10,Support resolved my issue quickly.
+SQ0000249,SV000429,rating_0_10,Support resolved my issue quickly.
+SQ0000250,SV000233,rating_0_10,Support resolved my issue quickly.
+SQ0000251,SV000162,free_text,How satisfied are you with the course?
+SQ0000252,SV000356,free_text,The platform was easy to use.
+SQ0000253,SV000073,rating_0_10,What can we improve?
+SQ0000254,SV000253,rating_0_10,What can we improve?
+SQ0000255,SV000122,rating_0_10,The platform was easy to use.
+SQ0000256,SV000409,rating_0_10,The platform was easy to use.
+SQ0000257,SV000526,likert_1_5,Support resolved my issue quickly.
+SQ0000258,SV000556,rating_0_10,How satisfied are you with the course?
+SQ0000259,SV000320,likert_1_5,What can we improve?
+SQ0000260,SV000025,likert_1_5,How likely are you to recommend us?
+SQ0000261,SV000377,likert_1_5,How likely are you to recommend us?
+SQ0000262,SV000174,rating_0_10,The platform was easy to use.
+SQ0000263,SV000262,rating_0_10,How likely are you to recommend us?
+SQ0000264,SV000375,likert_1_5,What can we improve?
+SQ0000265,SV000054,rating_0_10,Support resolved my issue quickly.
+SQ0000266,SV000124,free_text,How likely are you to recommend us?
+SQ0000267,SV000251,rating_0_10,Support resolved my issue quickly.
+SQ0000268,SV000309,free_text,Support resolved my issue quickly.
+SQ0000269,SV000490,likert_1_5,How likely are you to recommend us?
+SQ0000270,SV000427,likert_1_5,How satisfied are you with the course?
+SQ0000271,SV000262,rating_0_10,Support resolved my issue quickly.
+SQ0000272,SV000396,likert_1_5,The platform was easy to use.
+SQ0000273,SV000244,rating_0_10,What can we improve?
+SQ0000274,SV000098,free_text,The platform was easy to use.
+SQ0000275,SV000190,rating_0_10,What can we improve?
+SQ0000276,SV000027,rating_0_10,How likely are you to recommend us?
+SQ0000277,SV000660,rating_0_10,Support resolved my issue quickly.
+SQ0000278,SV000504,free_text,The platform was easy to use.
+SQ0000279,SV000026,rating_0_10,How satisfied are you with the course?
+SQ0000280,SV000484,rating_0_10,How satisfied are you with the course?
+SQ0000281,SV000475,rating_0_10,How satisfied are you with the course?
+SQ0000282,SV000469,likert_1_5,The platform was easy to use.
+SQ0000283,SV000398,free_text,How satisfied are you with the course?
+SQ0000284,SV000302,likert_1_5,The platform was easy to use.
+SQ0000285,SV000114,rating_0_10,What can we improve?
+SQ0000286,SV000449,likert_1_5,What can we improve?
+SQ0000287,SV000501,likert_1_5,The platform was easy to use.
+SQ0000288,SV000472,rating_0_10,Support resolved my issue quickly.
+SQ0000289,SV000653,free_text,How satisfied are you with the course?
+SQ0000290,SV000462,rating_0_10,How satisfied are you with the course?
+SQ0000291,SV000332,likert_1_5,The platform was easy to use.
+SQ0000292,SV000098,free_text,How satisfied are you with the course?
+SQ0000293,SV000389,rating_0_10,What can we improve?
+SQ0000294,SV000224,free_text,How likely are you to recommend us?
+SQ0000295,SV000223,likert_1_5,How satisfied are you with the course?
+SQ0000296,SV000565,rating_0_10,What can we improve?
+SQ0000297,SV000278,likert_1_5,How satisfied are you with the course?
+SQ0000298,SV000396,free_text,The platform was easy to use.
+SQ0000299,SV000405,rating_0_10,Support resolved my issue quickly.
+SQ0000300,SV000552,free_text,The platform was easy to use.
+SQ0000301,SV000032,free_text,The platform was easy to use.
+SQ0000302,SV000117,likert_1_5,Support resolved my issue quickly.
+SQ0000303,SV000159,rating_0_10,How likely are you to recommend us?
+SQ0000304,SV000006,likert_1_5,What can we improve?
+SQ0000305,SV000455,rating_0_10,The platform was easy to use.
+SQ0000306,SV000462,free_text,How likely are you to recommend us?
+SQ0000307,SV000264,rating_0_10,Support resolved my issue quickly.
+SQ0000308,SV000644,free_text,Support resolved my issue quickly.
+SQ0000309,SV000642,rating_0_10,How satisfied are you with the course?
+SQ0000310,SV000486,rating_0_10,How satisfied are you with the course?
+SQ0000311,SV000135,likert_1_5,What can we improve?
+SQ0000312,SV000087,rating_0_10,Support resolved my issue quickly.
+SQ0000313,SV000433,free_text,Support resolved my issue quickly.
+SQ0000314,SV000127,likert_1_5,Support resolved my issue quickly.
+SQ0000315,SV000151,likert_1_5,What can we improve?
+SQ0000316,SV000252,rating_0_10,Support resolved my issue quickly.
+SQ0000317,SV000452,likert_1_5,The platform was easy to use.
+SQ0000318,SV000554,free_text,How satisfied are you with the course?
+SQ0000319,SV000540,rating_0_10,What can we improve?
+SQ0000320,SV000322,likert_1_5,What can we improve?
+SQ0000321,SV000630,rating_0_10,Support resolved my issue quickly.
+SQ0000322,SV000296,likert_1_5,Support resolved my issue quickly.
+SQ0000323,SV000166,free_text,Support resolved my issue quickly.
+SQ0000324,SV000129,rating_0_10,Support resolved my issue quickly.
+SQ0000325,SV000637,free_text,Support resolved my issue quickly.
+SQ0000326,SV000239,rating_0_10,How satisfied are you with the course?
+SQ0000327,SV000378,free_text,What can we improve?
+SQ0000328,SV000234,free_text,Support resolved my issue quickly.
+SQ0000329,SV000353,rating_0_10,How likely are you to recommend us?
+SQ0000330,SV000416,rating_0_10,How likely are you to recommend us?
+SQ0000331,SV000647,rating_0_10,The platform was easy to use.
+SQ0000332,SV000414,likert_1_5,The platform was easy to use.
+SQ0000333,SV000582,rating_0_10,How likely are you to recommend us?
+SQ0000334,SV000277,free_text,How likely are you to recommend us?
+SQ0000335,SV000027,likert_1_5,How satisfied are you with the course?
+SQ0000336,SV000678,rating_0_10,How satisfied are you with the course?
+SQ0000337,SV000606,rating_0_10,The platform was easy to use.
+SQ0000338,SV000607,likert_1_5,Support resolved my issue quickly.
+SQ0000339,SV000250,free_text,How satisfied are you with the course?
+SQ0000340,SV000579,free_text,Support resolved my issue quickly.
+SQ0000341,SV000120,likert_1_5,How likely are you to recommend us?
+SQ0000342,SV000464,rating_0_10,The platform was easy to use.
+SQ0000343,SV000541,likert_1_5,What can we improve?
+SQ0000344,SV000175,free_text,How satisfied are you with the course?
+SQ0000345,SV000461,free_text,How satisfied are you with the course?
+SQ0000346,SV000637,free_text,Support resolved my issue quickly.
+SQ0000347,SV000302,rating_0_10,The platform was easy to use.
+SQ0000348,SV000290,likert_1_5,How satisfied are you with the course?
+SQ0000349,SV000623,rating_0_10,The platform was easy to use.
+SQ0000350,SV000054,likert_1_5,How satisfied are you with the course?
+SQ0000351,SV000157,rating_0_10,The platform was easy to use.
+SQ0000352,SV000456,rating_0_10,How likely are you to recommend us?
+SQ0000353,SV000309,rating_0_10,How satisfied are you with the course?
+SQ0000354,SV000433,likert_1_5,How likely are you to recommend us?
+SQ0000355,SV000627,likert_1_5,Support resolved my issue quickly.
+SQ0000356,SV000285,likert_1_5,Support resolved my issue quickly.
+SQ0000357,SV000361,free_text,How satisfied are you with the course?
+SQ0000358,SV000197,rating_0_10,The platform was easy to use.
+SQ0000359,SV000173,rating_0_10,The platform was easy to use.
+SQ0000360,SV000224,likert_1_5,Support resolved my issue quickly.
+SQ0000361,SV000588,rating_0_10,The platform was easy to use.
+SQ0000362,SV000090,likert_1_5,Support resolved my issue quickly.
+SQ0000363,SV000290,rating_0_10,Support resolved my issue quickly.
+SQ0000364,SV000519,free_text,The platform was easy to use.
+SQ0000365,SV000194,free_text,Support resolved my issue quickly.
+SQ0000366,SV000674,free_text,The platform was easy to use.
+SQ0000367,SV000505,likert_1_5,What can we improve?
+SQ0000368,SV000592,free_text,What can we improve?
+SQ0000369,SV000135,likert_1_5,What can we improve?
+SQ0000370,SV000523,likert_1_5,What can we improve?
+SQ0000371,SV000320,rating_0_10,Support resolved my issue quickly.
+SQ0000372,SV000226,rating_0_10,What can we improve?
+SQ0000373,SV000667,rating_0_10,Support resolved my issue quickly.
+SQ0000374,SV000561,free_text,What can we improve?
+SQ0000375,SV000527,likert_1_5,How likely are you to recommend us?
+SQ0000376,SV000473,likert_1_5,Support resolved my issue quickly.
+SQ0000377,SV000649,free_text,What can we improve?
+SQ0000378,SV000453,rating_0_10,How satisfied are you with the course?
+SQ0000379,SV000699,likert_1_5,Support resolved my issue quickly.
+SQ0000380,SV000475,free_text,How satisfied are you with the course?
+SQ0000381,SV000347,free_text,How likely are you to recommend us?
+SQ0000382,SV000255,rating_0_10,What can we improve?
+SQ0000383,SV000358,rating_0_10,The platform was easy to use.
+SQ0000384,SV000301,rating_0_10,The platform was easy to use.
+SQ0000385,SV000631,likert_1_5,How likely are you to recommend us?
+SQ0000386,SV000608,rating_0_10,How satisfied are you with the course?
+SQ0000387,SV000388,free_text,How likely are you to recommend us?
+SQ0000388,SV000377,rating_0_10,How likely are you to recommend us?
+SQ0000389,SV000224,rating_0_10,The platform was easy to use.
+SQ0000390,SV000574,rating_0_10,Support resolved my issue quickly.
+SQ0000391,SV000123,likert_1_5,Support resolved my issue quickly.
+SQ0000392,SV000453,likert_1_5,How likely are you to recommend us?
+SQ0000393,SV000479,free_text,How satisfied are you with the course?
+SQ0000394,SV000381,rating_0_10,What can we improve?
+SQ0000395,SV000247,rating_0_10,Support resolved my issue quickly.
+SQ0000396,SV000298,rating_0_10,What can we improve?
+SQ0000397,SV000392,rating_0_10,How satisfied are you with the course?
+SQ0000398,SV000682,free_text,The platform was easy to use.
+SQ0000399,SV000058,likert_1_5,The platform was easy to use.
+SQ0000400,SV000128,free_text,How satisfied are you with the course?
+SQ0000401,SV000303,likert_1_5,Support resolved my issue quickly.
+SQ0000402,SV000347,free_text,The platform was easy to use.
+SQ0000403,SV000261,likert_1_5,The platform was easy to use.
+SQ0000404,SV000333,rating_0_10,Support resolved my issue quickly.
+SQ0000405,SV000544,rating_0_10,The platform was easy to use.
+SQ0000406,SV000109,likert_1_5,How likely are you to recommend us?
+SQ0000407,SV000053,likert_1_5,The platform was easy to use.
+SQ0000408,SV000489,likert_1_5,How satisfied are you with the course?
+SQ0000409,SV000103,free_text,Support resolved my issue quickly.
+SQ0000410,SV000698,likert_1_5,How likely are you to recommend us?
+SQ0000411,SV000664,rating_0_10,The platform was easy to use.
+SQ0000412,SV000172,free_text,Support resolved my issue quickly.
+SQ0000413,SV000264,likert_1_5,How satisfied are you with the course?
+SQ0000414,SV000150,rating_0_10,How likely are you to recommend us?
+SQ0000415,SV000145,likert_1_5,How likely are you to recommend us?
+SQ0000416,SV000418,free_text,What can we improve?
+SQ0000417,SV000007,rating_0_10,What can we improve?
+SQ0000418,SV000694,free_text,The platform was easy to use.
+SQ0000419,SV000391,likert_1_5,How likely are you to recommend us?
+SQ0000420,SV000498,rating_0_10,How satisfied are you with the course?
+SQ0000421,SV000570,rating_0_10,How likely are you to recommend us?
+SQ0000422,SV000550,free_text,How likely are you to recommend us?
+SQ0000423,SV000404,free_text,What can we improve?
+SQ0000424,SV000344,rating_0_10,The platform was easy to use.
+SQ0000425,SV000186,likert_1_5,The platform was easy to use.
+SQ0000426,SV000002,rating_0_10,Support resolved my issue quickly.
+SQ0000427,SV000308,free_text,How likely are you to recommend us?
+SQ0000428,SV000173,likert_1_5,Support resolved my issue quickly.
+SQ0000429,SV000077,rating_0_10,Support resolved my issue quickly.
+SQ0000430,SV000296,rating_0_10,How likely are you to recommend us?
+SQ0000431,SV000103,likert_1_5,How satisfied are you with the course?
+SQ0000432,SV000390,rating_0_10,How satisfied are you with the course?
+SQ0000433,SV000205,rating_0_10,What can we improve?
+SQ0000434,SV000519,likert_1_5,How satisfied are you with the course?
+SQ0000435,SV000498,likert_1_5,How satisfied are you with the course?
+SQ0000436,SV000332,likert_1_5,Support resolved my issue quickly.
+SQ0000437,SV000303,rating_0_10,Support resolved my issue quickly.
+SQ0000438,SV000017,rating_0_10,Support resolved my issue quickly.
+SQ0000439,SV000387,rating_0_10,What can we improve?
+SQ0000440,SV000252,rating_0_10,How likely are you to recommend us?
+SQ0000441,SV000341,rating_0_10,Support resolved my issue quickly.
+SQ0000442,SV000504,free_text,What can we improve?
+SQ0000443,SV000618,likert_1_5,How likely are you to recommend us?
+SQ0000444,SV000528,free_text,How satisfied are you with the course?
+SQ0000445,SV000613,likert_1_5,Support resolved my issue quickly.
+SQ0000446,SV000004,likert_1_5,What can we improve?
+SQ0000447,SV000675,likert_1_5,How likely are you to recommend us?
+SQ0000448,SV000369,rating_0_10,What can we improve?
+SQ0000449,SV000590,rating_0_10,The platform was easy to use.
+SQ0000450,SV000661,likert_1_5,What can we improve?
+SQ0000451,SV000184,free_text,Support resolved my issue quickly.
+SQ0000452,SV000648,rating_0_10,How likely are you to recommend us?
+SQ0000453,SV000369,free_text,The platform was easy to use.
+SQ0000454,SV000529,likert_1_5,How likely are you to recommend us?
+SQ0000455,SV000217,rating_0_10,How likely are you to recommend us?
+SQ0000456,SV000055,likert_1_5,How satisfied are you with the course?
+SQ0000457,SV000658,rating_0_10,Support resolved my issue quickly.
+SQ0000458,SV000108,rating_0_10,The platform was easy to use.
+SQ0000459,SV000161,free_text,How likely are you to recommend us?
+SQ0000460,SV000376,likert_1_5,How likely are you to recommend us?
+SQ0000461,SV000222,free_text,How likely are you to recommend us?
+SQ0000462,SV000418,rating_0_10,How satisfied are you with the course?
+SQ0000463,SV000045,free_text,Support resolved my issue quickly.
+SQ0000464,SV000444,rating_0_10,How likely are you to recommend us?
+SQ0000465,SV000409,free_text,What can we improve?
+SQ0000466,SV000025,likert_1_5,How satisfied are you with the course?
+SQ0000467,SV000384,likert_1_5,How likely are you to recommend us?
+SQ0000468,SV000624,rating_0_10,How satisfied are you with the course?
+SQ0000469,SV000555,rating_0_10,How satisfied are you with the course?
+SQ0000470,SV000607,likert_1_5,The platform was easy to use.
+SQ0000471,SV000608,rating_0_10,How satisfied are you with the course?
+SQ0000472,SV000364,likert_1_5,Support resolved my issue quickly.
+SQ0000473,SV000342,rating_0_10,How likely are you to recommend us?
+SQ0000474,SV000375,likert_1_5,Support resolved my issue quickly.
+SQ0000475,SV000421,rating_0_10,Support resolved my issue quickly.
+SQ0000476,SV000355,free_text,What can we improve?
+SQ0000477,SV000581,likert_1_5,How satisfied are you with the course?
+SQ0000478,SV000128,free_text,Support resolved my issue quickly.
+SQ0000479,SV000077,likert_1_5,Support resolved my issue quickly.
+SQ0000480,SV000043,likert_1_5,Support resolved my issue quickly.
+SQ0000481,SV000195,rating_0_10,Support resolved my issue quickly.
+SQ0000482,SV000043,likert_1_5,Support resolved my issue quickly.
+SQ0000483,SV000314,rating_0_10,How likely are you to recommend us?
+SQ0000484,SV000390,rating_0_10,Support resolved my issue quickly.
+SQ0000485,SV000638,rating_0_10,How likely are you to recommend us?
+SQ0000486,SV000645,free_text,Support resolved my issue quickly.
+SQ0000487,SV000373,likert_1_5,The platform was easy to use.
+SQ0000488,SV000399,rating_0_10,How satisfied are you with the course?
+SQ0000489,SV000424,free_text,How satisfied are you with the course?
+SQ0000490,SV000028,likert_1_5,How likely are you to recommend us?
+SQ0000491,SV000585,rating_0_10,Support resolved my issue quickly.
+SQ0000492,SV000414,rating_0_10,What can we improve?
+SQ0000493,SV000677,rating_0_10,The platform was easy to use.
+SQ0000494,SV000598,rating_0_10,How satisfied are you with the course?
+SQ0000495,SV000443,rating_0_10,How likely are you to recommend us?
+SQ0000496,SV000025,rating_0_10,Support resolved my issue quickly.
+SQ0000497,SV000260,rating_0_10,How satisfied are you with the course?
+SQ0000498,SV000596,rating_0_10,What can we improve?
+SQ0000499,SV000163,likert_1_5,How likely are you to recommend us?
+SQ0000500,SV000121,rating_0_10,The platform was easy to use.
+SQ0000501,SV000398,free_text,How likely are you to recommend us?
+SQ0000502,SV000006,rating_0_10,How satisfied are you with the course?
+SQ0000503,SV000104,rating_0_10,What can we improve?
+SQ0000504,SV000560,rating_0_10,Support resolved my issue quickly.
+SQ0000505,SV000554,rating_0_10,How likely are you to recommend us?
+SQ0000506,SV000138,likert_1_5,How satisfied are you with the course?
+SQ0000507,SV000469,free_text,The platform was easy to use.
+SQ0000508,SV000317,rating_0_10,The platform was easy to use.
+SQ0000509,SV000099,likert_1_5,Support resolved my issue quickly.
+SQ0000510,SV000468,rating_0_10,What can we improve?
+SQ0000511,SV000169,rating_0_10,How satisfied are you with the course?
+SQ0000512,SV000488,likert_1_5,What can we improve?
+SQ0000513,SV000078,rating_0_10,What can we improve?
+SQ0000514,SV000340,likert_1_5,How likely are you to recommend us?
+SQ0000515,SV000497,free_text,How satisfied are you with the course?
+SQ0000516,SV000071,rating_0_10,Support resolved my issue quickly.
+SQ0000517,SV000409,likert_1_5,How likely are you to recommend us?
+SQ0000518,SV000377,rating_0_10,How likely are you to recommend us?
+SQ0000519,SV000487,likert_1_5,How satisfied are you with the course?
+SQ0000520,SV000608,free_text,How satisfied are you with the course?
+SQ0000521,SV000072,free_text,How satisfied are you with the course?
+SQ0000522,SV000564,rating_0_10,The platform was easy to use.
+SQ0000523,SV000086,likert_1_5,The platform was easy to use.
+SQ0000524,SV000411,free_text,What can we improve?
+SQ0000525,SV000183,rating_0_10,How likely are you to recommend us?
+SQ0000526,SV000086,likert_1_5,How satisfied are you with the course?
+SQ0000527,SV000162,rating_0_10,What can we improve?
+SQ0000528,SV000514,free_text,The platform was easy to use.
+SQ0000529,SV000622,likert_1_5,Support resolved my issue quickly.
+SQ0000530,SV000034,rating_0_10,How likely are you to recommend us?
+SQ0000531,SV000434,likert_1_5,How satisfied are you with the course?
+SQ0000532,SV000207,rating_0_10,What can we improve?
+SQ0000533,SV000458,likert_1_5,How likely are you to recommend us?
+SQ0000534,SV000328,rating_0_10,How satisfied are you with the course?
+SQ0000535,SV000641,free_text,The platform was easy to use.
+SQ0000536,SV000411,rating_0_10,How likely are you to recommend us?
+SQ0000537,SV000041,likert_1_5,Support resolved my issue quickly.
+SQ0000538,SV000429,rating_0_10,How satisfied are you with the course?
+SQ0000539,SV000212,likert_1_5,What can we improve?
+SQ0000540,SV000468,free_text,How satisfied are you with the course?
+SQ0000541,SV000003,rating_0_10,The platform was easy to use.
+SQ0000542,SV000627,rating_0_10,How satisfied are you with the course?
+SQ0000543,SV000425,free_text,How satisfied are you with the course?
+SQ0000544,SV000009,rating_0_10,Support resolved my issue quickly.
+SQ0000545,SV000136,rating_0_10,How likely are you to recommend us?
+SQ0000546,SV000057,rating_0_10,The platform was easy to use.
+SQ0000547,SV000676,likert_1_5,What can we improve?
+SQ0000548,SV000660,likert_1_5,Support resolved my issue quickly.
+SQ0000549,SV000118,likert_1_5,The platform was easy to use.
+SQ0000550,SV000360,rating_0_10,What can we improve?
+SQ0000551,SV000052,rating_0_10,What can we improve?
+SQ0000552,SV000243,rating_0_10,What can we improve?
+SQ0000553,SV000060,rating_0_10,How satisfied are you with the course?
+SQ0000554,SV000588,free_text,The platform was easy to use.
+SQ0000555,SV000549,rating_0_10,What can we improve?
+SQ0000556,SV000046,likert_1_5,Support resolved my issue quickly.
+SQ0000557,SV000489,rating_0_10,The platform was easy to use.
+SQ0000558,SV000524,free_text,The platform was easy to use.
+SQ0000559,SV000210,rating_0_10,How satisfied are you with the course?
+SQ0000560,SV000328,rating_0_10,How likely are you to recommend us?
+SQ0000561,SV000216,free_text,How likely are you to recommend us?
+SQ0000562,SV000665,rating_0_10,How likely are you to recommend us?
+SQ0000563,SV000482,rating_0_10,How satisfied are you with the course?
+SQ0000564,SV000229,free_text,The platform was easy to use.
+SQ0000565,SV000599,free_text,What can we improve?
+SQ0000566,SV000416,rating_0_10,Support resolved my issue quickly.
+SQ0000567,SV000218,likert_1_5,How satisfied are you with the course?
+SQ0000568,SV000664,rating_0_10,How likely are you to recommend us?
+SQ0000569,SV000492,likert_1_5,How likely are you to recommend us?
+SQ0000570,SV000240,rating_0_10,The platform was easy to use.
+SQ0000571,SV000051,rating_0_10,How satisfied are you with the course?
+SQ0000572,SV000348,rating_0_10,What can we improve?
+SQ0000573,SV000054,likert_1_5,What can we improve?
+SQ0000574,SV000476,free_text,What can we improve?
+SQ0000575,SV000327,rating_0_10,What can we improve?
+SQ0000576,SV000271,rating_0_10,The platform was easy to use.
+SQ0000577,SV000003,likert_1_5,Support resolved my issue quickly.
+SQ0000578,SV000405,likert_1_5,Support resolved my issue quickly.
+SQ0000579,SV000252,rating_0_10,What can we improve?
+SQ0000580,SV000221,free_text,Support resolved my issue quickly.
+SQ0000581,SV000114,rating_0_10,The platform was easy to use.
+SQ0000582,SV000392,rating_0_10,What can we improve?
+SQ0000583,SV000479,likert_1_5,The platform was easy to use.
+SQ0000584,SV000225,free_text,What can we improve?
+SQ0000585,SV000390,rating_0_10,What can we improve?
+SQ0000586,SV000119,rating_0_10,What can we improve?
+SQ0000587,SV000694,rating_0_10,What can we improve?
+SQ0000588,SV000249,likert_1_5,Support resolved my issue quickly.
+SQ0000589,SV000465,rating_0_10,Support resolved my issue quickly.
+SQ0000590,SV000025,rating_0_10,The platform was easy to use.
+SQ0000591,SV000261,rating_0_10,What can we improve?
+SQ0000592,SV000168,rating_0_10,How satisfied are you with the course?
+SQ0000593,SV000289,rating_0_10,How likely are you to recommend us?
+SQ0000594,SV000500,rating_0_10,The platform was easy to use.
+SQ0000595,SV000654,free_text,What can we improve?
+SQ0000596,SV000625,rating_0_10,How likely are you to recommend us?
+SQ0000597,SV000551,likert_1_5,The platform was easy to use.
+SQ0000598,SV000024,rating_0_10,How likely are you to recommend us?
+SQ0000599,SV000624,likert_1_5,Support resolved my issue quickly.
+SQ0000600,SV000401,free_text,Support resolved my issue quickly.
+SQ0000601,SV000095,rating_0_10,How satisfied are you with the course?
+SQ0000602,SV000633,rating_0_10,Support resolved my issue quickly.
+SQ0000603,SV000356,free_text,Support resolved my issue quickly.
+SQ0000604,SV000526,free_text,What can we improve?
+SQ0000605,SV000539,likert_1_5,How likely are you to recommend us?
+SQ0000606,SV000477,rating_0_10,What can we improve?
+SQ0000607,SV000514,free_text,Support resolved my issue quickly.
+SQ0000608,SV000558,rating_0_10,How likely are you to recommend us?
+SQ0000609,SV000267,likert_1_5,The platform was easy to use.
+SQ0000610,SV000691,likert_1_5,Support resolved my issue quickly.
+SQ0000611,SV000259,rating_0_10,What can we improve?
+SQ0000612,SV000555,rating_0_10,Support resolved my issue quickly.
+SQ0000613,SV000697,rating_0_10,How likely are you to recommend us?
+SQ0000614,SV000253,rating_0_10,What can we improve?
+SQ0000615,SV000228,free_text,How satisfied are you with the course?
+SQ0000616,SV000587,rating_0_10,Support resolved my issue quickly.
+SQ0000617,SV000319,likert_1_5,What can we improve?
+SQ0000618,SV000372,likert_1_5,How likely are you to recommend us?
+SQ0000619,SV000109,likert_1_5,How satisfied are you with the course?
+SQ0000620,SV000532,rating_0_10,How satisfied are you with the course?
+SQ0000621,SV000483,rating_0_10,Support resolved my issue quickly.
+SQ0000622,SV000056,rating_0_10,How satisfied are you with the course?
+SQ0000623,SV000090,likert_1_5,Support resolved my issue quickly.
+SQ0000624,SV000524,likert_1_5,The platform was easy to use.
+SQ0000625,SV000124,free_text,How satisfied are you with the course?
+SQ0000626,SV000073,rating_0_10,How satisfied are you with the course?
+SQ0000627,SV000185,free_text,What can we improve?
+SQ0000628,SV000147,likert_1_5,How satisfied are you with the course?
+SQ0000629,SV000642,rating_0_10,The platform was easy to use.
+SQ0000630,SV000615,free_text,How likely are you to recommend us?
+SQ0000631,SV000597,rating_0_10,How satisfied are you with the course?
+SQ0000632,SV000011,rating_0_10,Support resolved my issue quickly.
+SQ0000633,SV000194,free_text,Support resolved my issue quickly.
+SQ0000634,SV000641,likert_1_5,Support resolved my issue quickly.
+SQ0000635,SV000194,likert_1_5,The platform was easy to use.
+SQ0000636,SV000239,rating_0_10,Support resolved my issue quickly.
+SQ0000637,SV000672,rating_0_10,The platform was easy to use.
+SQ0000638,SV000695,rating_0_10,The platform was easy to use.
+SQ0000639,SV000188,rating_0_10,How likely are you to recommend us?
+SQ0000640,SV000342,rating_0_10,Support resolved my issue quickly.
+SQ0000641,SV000096,rating_0_10,How likely are you to recommend us?
+SQ0000642,SV000699,rating_0_10,How satisfied are you with the course?
+SQ0000643,SV000346,rating_0_10,How likely are you to recommend us?
+SQ0000644,SV000297,free_text,How likely are you to recommend us?
+SQ0000645,SV000091,rating_0_10,How likely are you to recommend us?
+SQ0000646,SV000525,likert_1_5,What can we improve?
+SQ0000647,SV000529,rating_0_10,Support resolved my issue quickly.
+SQ0000648,SV000602,rating_0_10,What can we improve?
+SQ0000649,SV000191,free_text,How likely are you to recommend us?
+SQ0000650,SV000010,likert_1_5,How likely are you to recommend us?
+SQ0000651,SV000599,rating_0_10,The platform was easy to use.
+SQ0000652,SV000413,rating_0_10,How satisfied are you with the course?
+SQ0000653,SV000306,likert_1_5,How satisfied are you with the course?
+SQ0000654,SV000644,likert_1_5,The platform was easy to use.
+SQ0000655,SV000455,likert_1_5,How satisfied are you with the course?
+SQ0000656,SV000628,likert_1_5,The platform was easy to use.
+SQ0000657,SV000402,free_text,How likely are you to recommend us?
+SQ0000658,SV000169,likert_1_5,Support resolved my issue quickly.
+SQ0000659,SV000435,likert_1_5,Support resolved my issue quickly.
+SQ0000660,SV000306,likert_1_5,The platform was easy to use.
+SQ0000661,SV000565,likert_1_5,Support resolved my issue quickly.
+SQ0000662,SV000245,rating_0_10,Support resolved my issue quickly.
+SQ0000663,SV000283,likert_1_5,How satisfied are you with the course?
+SQ0000664,SV000204,rating_0_10,Support resolved my issue quickly.
+SQ0000665,SV000595,likert_1_5,How likely are you to recommend us?
+SQ0000666,SV000169,likert_1_5,What can we improve?
+SQ0000667,SV000135,rating_0_10,How likely are you to recommend us?
+SQ0000668,SV000530,rating_0_10,The platform was easy to use.
+SQ0000669,SV000301,free_text,The platform was easy to use.
+SQ0000670,SV000309,rating_0_10,Support resolved my issue quickly.
+SQ0000671,SV000040,free_text,How satisfied are you with the course?
+SQ0000672,SV000241,rating_0_10,Support resolved my issue quickly.
+SQ0000673,SV000576,rating_0_10,How satisfied are you with the course?
+SQ0000674,SV000487,likert_1_5,How likely are you to recommend us?
+SQ0000675,SV000674,free_text,How satisfied are you with the course?
+SQ0000676,SV000433,rating_0_10,How likely are you to recommend us?
+SQ0000677,SV000320,likert_1_5,The platform was easy to use.
+SQ0000678,SV000244,likert_1_5,How satisfied are you with the course?
+SQ0000679,SV000391,rating_0_10,Support resolved my issue quickly.
+SQ0000680,SV000185,likert_1_5,How satisfied are you with the course?
+SQ0000681,SV000506,rating_0_10,What can we improve?
+SQ0000682,SV000218,rating_0_10,The platform was easy to use.
+SQ0000683,SV000396,rating_0_10,How satisfied are you with the course?
+SQ0000684,SV000633,free_text,Support resolved my issue quickly.
+SQ0000685,SV000311,rating_0_10,How likely are you to recommend us?
+SQ0000686,SV000367,likert_1_5,How likely are you to recommend us?
+SQ0000687,SV000091,rating_0_10,How likely are you to recommend us?
+SQ0000688,SV000296,likert_1_5,What can we improve?
+SQ0000689,SV000323,rating_0_10,Support resolved my issue quickly.
+SQ0000690,SV000412,rating_0_10,Support resolved my issue quickly.
+SQ0000691,SV000190,likert_1_5,What can we improve?
+SQ0000692,SV000403,rating_0_10,How satisfied are you with the course?
+SQ0000693,SV000131,likert_1_5,How satisfied are you with the course?
+SQ0000694,SV000608,rating_0_10,Support resolved my issue quickly.
+SQ0000695,SV000639,rating_0_10,How likely are you to recommend us?
+SQ0000696,SV000225,likert_1_5,How likely are you to recommend us?
+SQ0000697,SV000057,likert_1_5,How likely are you to recommend us?
+SQ0000698,SV000625,free_text,How satisfied are you with the course?
+SQ0000699,SV000584,rating_0_10,Support resolved my issue quickly.
+SQ0000700,SV000634,likert_1_5,What can we improve?
+SQ0000701,SV000316,free_text,How satisfied are you with the course?
+SQ0000702,SV000091,free_text,How likely are you to recommend us?
+SQ0000703,SV000027,rating_0_10,What can we improve?
+SQ0000704,SV000502,free_text,The platform was easy to use.
+SQ0000705,SV000525,rating_0_10,Support resolved my issue quickly.
+SQ0000706,SV000314,rating_0_10,How likely are you to recommend us?
+SQ0000707,SV000343,likert_1_5,How likely are you to recommend us?
+SQ0000708,SV000046,likert_1_5,How satisfied are you with the course?
+SQ0000709,SV000194,likert_1_5,How satisfied are you with the course?
+SQ0000710,SV000427,likert_1_5,The platform was easy to use.
+SQ0000711,SV000254,rating_0_10,How likely are you to recommend us?
+SQ0000712,SV000080,free_text,Support resolved my issue quickly.
+SQ0000713,SV000189,rating_0_10,The platform was easy to use.
+SQ0000714,SV000263,rating_0_10,The platform was easy to use.
+SQ0000715,SV000387,likert_1_5,How likely are you to recommend us?
+SQ0000716,SV000187,likert_1_5,How satisfied are you with the course?
+SQ0000717,SV000032,rating_0_10,Support resolved my issue quickly.
+SQ0000718,SV000540,likert_1_5,The platform was easy to use.
+SQ0000719,SV000288,likert_1_5,Support resolved my issue quickly.
+SQ0000720,SV000584,rating_0_10,What can we improve?
+SQ0000721,SV000543,rating_0_10,What can we improve?
+SQ0000722,SV000246,free_text,The platform was easy to use.
+SQ0000723,SV000223,rating_0_10,What can we improve?
+SQ0000724,SV000603,likert_1_5,The platform was easy to use.
+SQ0000725,SV000681,rating_0_10,How satisfied are you with the course?
+SQ0000726,SV000648,rating_0_10,How likely are you to recommend us?
+SQ0000727,SV000002,free_text,The platform was easy to use.
+SQ0000728,SV000210,rating_0_10,How satisfied are you with the course?
+SQ0000729,SV000490,rating_0_10,What can we improve?
+SQ0000730,SV000329,free_text,Support resolved my issue quickly.
+SQ0000731,SV000290,free_text,The platform was easy to use.
+SQ0000732,SV000169,rating_0_10,What can we improve?
+SQ0000733,SV000085,rating_0_10,The platform was easy to use.
+SQ0000734,SV000264,rating_0_10,How satisfied are you with the course?
+SQ0000735,SV000073,rating_0_10,The platform was easy to use.
+SQ0000736,SV000678,rating_0_10,The platform was easy to use.
+SQ0000737,SV000114,likert_1_5,How satisfied are you with the course?
+SQ0000738,SV000673,likert_1_5,How likely are you to recommend us?
+SQ0000739,SV000539,rating_0_10,The platform was easy to use.
+SQ0000740,SV000685,rating_0_10,How satisfied are you with the course?

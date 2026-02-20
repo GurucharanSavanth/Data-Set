@@ -1,0 +1,1 @@
+Relationships: learners→orders→enrollments→sessions/lms_events; plus feedback and surveys.
